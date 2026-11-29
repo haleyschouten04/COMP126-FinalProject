@@ -1,0 +1,467 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Playwrite NZ Basic', 'Playwrite US Modern', sans-serif;
+}
+
+body {
+    background-color: #CFD8C5;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+h2 {
+    font-size: 22px;
+    text-decoration: underline solid black;
+}
+
+h3 {
+    font-size: 20px;
+    text-decoration: underline solid black;
+}
+
+
+
+p {
+    font-size: 16px;
+}
+
+
+
+.header {
+    color: black;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    position: relative;
+
+    background-image: url('images/lex-sirikiat-1tEkissU8dY-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.imgcopy {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    font-size: 8px;
+    color: white;
+    margin: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+
+    border: 2px solid #B08A62;
+    border-radius: 10px;
+    background-color: #F4F1EA;
+}
+
+
+.logo img {
+    width: 2em;
+    height: 2em;
+    object-fit: contain;
+}
+
+
+.nav-image img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    object-fit: cover;
+}
+
+
+.navbar-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.navbar-menu nav {
+    display: flex;
+}
+
+.navbar-menu a {
+    color: black;
+    padding: 14px 20px;
+    text-decoration: none;    
+    margin: 10px;
+
+    background-color: #F4F1EA;
+    border: 2px dashed #B08A62; 
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+}
+
+.navbar-menu a:hover {
+    background-color: #8FA584;
+    border: 2px dashed white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    padding: 14px 20px;
+}
+
+.navbar-menu a:hover:focus{
+    outline: 2px solid #B08A62;
+}
+
+
+
+main.home {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 20px;
+    text-align: center;
+    line-height: 30px;
+    color: black;
+}
+
+.home .hours{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+
+    border: 2px solid #B08A62;
+    background-color: #F4F1EA;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.home .intro-menu{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+
+    border: 2px solid #B08A62;
+    background-color: #F4F1EA;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.home .intro-events{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-bottom: 20px;
+
+    border: 2px solid #B08A62;
+    background-color: #F4F1EA;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+main.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 20px;
+    text-align: center;
+    line-height: 30px;
+    color: black;
+}
+
+.menu .esspresso {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    color: white;
+    
+    border: 2px solid #B08A62;
+    background-color: #4E5B43;
+    background-image: url('images/aleyna-catak-iCyEPaLdPAs-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin: 20px;
+} 
+
+.menu .tea {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    color: white;
+
+    border: 2px solid #B08A62;
+    background-color: #4E5B43;
+    background-image: url('images/aleyna-catak-iCyEPaLdPAs-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.menu .extra {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    color: white;
+
+    border: 2px solid #B08A62;
+    background-color: #4E5B43;
+    background-image: url('images/aleyna-catak-iCyEPaLdPAs-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+.menu .food {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+
+    color: white;
+
+    border: 2px solid #B08A62;
+    background-color: #4E5B43;
+    background-image: url('images/aleyna-catak-iCyEPaLdPAs-unsplash.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+
+
+.gallery {
+    display: grid;
+    place-items: center;
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.gallery img {
+    border: 2px solid #B08A62;
+}
+
+
+.sign-up {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    padding: 20px;
+    text-align: center;
+
+    color: black;
+
+    border: 2px solid #B08A62;
+    border-radius: 10px;
+    background-color: #F4F1EA;
+    margin: 20px;
+}
+
+.sign-up button {
+    padding: 10px 20px;
+    border: 2px dashed #B08A62;
+    border-radius: 10px;
+    background-color: #F4F1EA;
+    color: Black;
+    cursor: pointer;
+}
+
+.sign-up button:hover {
+    background-color: #4E5B43;
+    border: 2px dashed white;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, border 0.3s ease;
+}
+
+.sign-up button:hover:focus {
+    outline: 2px solid #B08A62;
+}
+
+
+.events {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+
+    padding: 20px;
+    text-align: center;
+
+    color: black;
+
+    border: 2px solid #B08A62;
+    border-radius: 10px;
+    background-color: #F4F1EA;
+    margin: 20px;
+}
+
+.events button {
+    padding: 10px 20px;
+    border: 2px dashed #B08A62;
+    border-radius: 10px;
+    background-color: #F4F1EA;
+    color: Black;
+    cursor: pointer;
+}
+
+.events button:hover {
+    background-color: #4E5B43;
+    border: 2px dashed white;
+    color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease, border 0.3s ease;
+}
+
+.events button:hover:focus {
+    outline: 2px solid #B08A62;
+}
+
+
+
+.internal-link {
+    text-decoration: underline solid #0000EE;
+}
+
+.internal-link:hover {
+    color: darkblue;
+    text-decoration: underline solid darkblue;
+}
+
+.internal-link:focus {
+    outline: 2px solid #0000EE;
+    color: #0000EE;
+    text-decoration: underline solid #0000EE;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #B08A62;
+    color: white;
+    font-size: 12px;
+}
+.footer-link {
+    color: white;
+    text-decoration: underline solid white;
+}
+
+.footer-link:hover {
+    color: black;
+    text-decoration: underline solid black;
+}
+
+footer a:focus {
+    outline: 2px solid white;
+}
+
+
+
+
+
+
+@media screen and (max-width: 1023px) {
+    .navbar-menu nav {
+        flex-direction: column;
+    }
+
+    body:has(aside) {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "header"
+            "main"
+            "aside"
+            "footer";
+    }
+
+    body:has(aside) .header {
+        grid-area: header;
+    }
+
+    body:has(aside) main.menu {
+        grid-area: main;
+    }
+
+    body:has(aside) .gallery {
+        grid-area: aside;
+    }
+
+    body:has(aside) footer {
+        grid-area: footer;
+    }
+}
+
+
+
+@media screen and (min-width: 1024px) {
+    main.home {
+        flex-direction: row;
+    }
+
+    main.home > div {
+        flex: 1;
+    }
+
+    body:has(aside) {
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+        grid-template-areas: 
+            "header header"
+            "aside main"
+            "footer footer";
+        min-height: 100vh;
+    }
+
+    body:has(aside) .header {
+        grid-area: header;
+    }
+
+    body:has(aside) main.menu {
+        grid-area: main;
+    }
+
+    body:has(aside) .gallery {
+        grid-area: aside;
+    }
+
+    body:has(aside) footer {
+        grid-area: footer;
+    }
+
+    main.menu {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+        flex-direction: initial;
+    }
+
+    main.menu > div {
+        flex: initial;
+    }
+}
