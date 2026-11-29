@@ -88,6 +88,7 @@ p {
 
 .navbar-menu nav {
     display: flex;
+    flex-direction: column;
 }
 
 .navbar-menu a {
@@ -109,6 +110,8 @@ p {
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     cursor: pointer;
     padding: 14px 20px;
+    transition: background-color 1s ease, border 0.5s ease;
+
 }
 
 .navbar-menu a:hover:focus{
@@ -256,14 +259,15 @@ main.menu {
 .gallery {
     display: grid;
     place-items: center;
-    grid-template-columns: 1fr;
-    max-width: 600px;
-    margin: 0 auto;
-    overflow: hidden;
 }
 
 .gallery img {
     border: 2px solid #B08A62;
+    width: 50%;
+    height: auto;
+    grid-column: 1;
+    grid-row: 1;
+    margin-bottom: 20px;
 }
 
 
@@ -287,8 +291,9 @@ main.menu {
     padding: 10px 20px;
     border: 2px dashed #B08A62;
     border-radius: 10px;
-    background-color: #F4F1EA;
+    background-color: #CFD8C5;
     color: Black;
+    font-weight: bold;
     cursor: pointer;
 }
 
@@ -297,7 +302,7 @@ main.menu {
     border: 2px dashed white;
     color: white;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    transition: background-color 0.3s ease, border 0.3s ease;
+    transition: background-color 2s ease, border 0.5s ease;
 }
 
 .sign-up button:hover:focus {
@@ -325,8 +330,9 @@ main.menu {
     padding: 10px 20px;
     border: 2px dashed #B08A62;
     border-radius: 10px;
-    background-color: #F4F1EA;
+    background-color: #CFD8C5;
     color: Black;
+    font-weight: bold;
     cursor: pointer;
 }
 
@@ -335,7 +341,7 @@ main.menu {
     border: 2px dashed white;
     color: white;
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-    transition: background-color 0.3s ease, border 0.3s ease;
+    transition: background-color 2s ease, border 0.5s ease;
 }
 
 .events button:hover:focus {
@@ -385,83 +391,26 @@ footer a:focus {
 
 
 
-@media screen and (max-width: 1023px) {
-    .navbar-menu nav {
-        flex-direction: column;
-    }
-
-    body:has(aside) {
-        display: grid;
-        grid-template-columns: 1fr;
-        grid-template-areas: 
-            "header"
-            "main"
-            "aside"
-            "footer";
-    }
-
-    body:has(aside) .header {
-        grid-area: header;
-    }
-
-    body:has(aside) main.menu {
-        grid-area: main;
-    }
-
-    body:has(aside) .gallery {
-        grid-area: aside;
-    }
-
-    body:has(aside) footer {
-        grid-area: footer;
-    }
-}
-
-
-
 @media screen and (min-width: 1024px) {
+    .navbar-menu nav {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
     main.home {
         flex-direction: row;
+        flex-wrap: nowrap;
     }
 
     main.home > div {
         flex: 1;
+        min-width: 0;
+        margin: 0px;
     }
 
-    body:has(aside) {
+    main.menu{
         display: grid;
-        grid-template-columns: 1fr 2fr;
-        grid-template-areas: 
-            "header header"
-            "aside main"
-            "footer footer";
-        min-height: 100vh;
-    }
-
-    body:has(aside) .header {
-        grid-area: header;
-    }
-
-    body:has(aside) main.menu {
-        grid-area: main;
-    }
-
-    body:has(aside) .gallery {
-        grid-area: aside;
-    }
-
-    body:has(aside) footer {
-        grid-area: footer;
-    }
-
-    main.menu {
-        display: grid;
-        grid-template-columns: 1fr 1fr;
-        gap: 2rem;
-        flex-direction: initial;
-    }
-
-    main.menu > div {
-        flex: initial;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem; 
     }
 }
